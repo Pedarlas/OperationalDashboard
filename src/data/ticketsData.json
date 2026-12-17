@@ -1,0 +1,115 @@
+[
+  {
+    "group": "RNO-100",
+    "statuses": {
+      "Assigned":         { "sev2": 3,  "sev3": 15, "sev4": 0,  "sev5": 0 },
+      "Pending":          { "sev2": 0,  "sev3": 18, "sev4": 0,  "sev5": 0 },
+      "Work In Progress": { "sev2": 0,  "sev3": 1,  "sev4": 0,  "sev5": 0 }
+    },
+    "totals": { "sev2": 3,  "sev3": 34, "sev4": 0,  "sev5": 0, "grand": 37 }
+  },
+  {
+    "group": "RNO-101",
+    "statuses": {
+      "Assigned":         { "sev2": 0,  "sev3": 6,  "sev4": 0,  "sev5": 0 },
+      "Pending":          { "sev2": 0,  "sev3": 8,  "sev4": 0,  "sev5": 0 },
+      "Work In Progress": { "sev2": 0,  "sev3": 10, "sev4": 0,  "sev5": 0 }
+    },
+    "totals": { "sev2": 0,  "sev3": 24, "sev4": 0,  "sev5": 0, "grand": 24 }
+  },
+  {
+    "group": "RNO-102",
+    "statuses": {
+      "Assigned":         { "sev2": 0,  "sev3": 4,  "sev4": 1,  "sev5": 0 },
+      "Pending":          { "sev2": 0,  "sev3": 7,  "sev4": 0,  "sev5": 0 },
+      "Work In Progress": { "sev2": 0,  "sev3": 3,  "sev4": 0,  "sev5": 0 }
+    },
+    "totals": { "sev2": 0,  "sev3": 14, "sev4": 1,  "sev5": 0, "grand": 15 }
+  },
+  {
+    "group": "RNO-116",
+    "statuses": {
+      "Assigned":         { "sev2": 0,  "sev3": 17, "sev4": 0,  "sev5": 0 },
+      "Pending":          { "sev2": 0,  "sev3": 35, "sev4": 0,  "sev5": 0 },
+      "Work In Progress": { "sev2": 0,  "sev3": 3,  "sev4": 0,  "sev5": 0 }
+    },
+    "totals": { "sev2": 0,  "sev3": 55, "sev4": 0,  "sev5": 0, "grand": 55 }
+  },
+  {
+    "group": "RNO-120",
+    "statuses": {
+      "Assigned":         { "sev2": 0,  "sev3": 2,  "sev4": 1,  "sev5": 0 },
+      "Pending":          { "sev2": 0,  "sev3": 38, "sev4": 0,  "sev5": 0 },
+      "Work In Progress": { "sev2": 0,  "sev3": 2,  "sev4": 0,  "sev5": 0 }
+    },
+    "totals": { "sev2": 0,  "sev3": 42, "sev4": 1,  "sev5": 0, "grand": 43 }
+  },
+  {
+    "group": "RNO-121",
+    "statuses": {
+      "Assigned":         { "sev2": 0,  "sev3": 1,  "sev4": 0,  "sev5": 0 },
+      "Pending":          { "sev2": 0,  "sev3": 2,  "sev4": 0,  "sev5": 0 }
+    },
+    "totals": { "sev2": 0,  "sev3": 3,  "sev4": 0,  "sev5": 0, "grand": 3  }
+  },
+  {
+    "group": "RNO-600",
+    "statuses": {
+      "Assigned":         { "sev2": 0,  "sev3": 7,  "sev4": 2,  "sev5": 0 }
+    },
+    "totals": { "sev2": 0,  "sev3": 7,  "sev4": 2,  "sev5": 0, "grand": 9  }
+  },
+  {
+    "group": "RNO-70",
+    "statuses": {
+      "Assigned":         { "sev2": 1,  "sev3": 30, "sev4": 1,  "sev5": 0 },
+      "Pending":          { "sev2": 30, "sev3": 1,  "sev4": 0,  "sev5": 0 },
+      "Work In Progress": { "sev2": 0,  "sev3": 1,  "sev4": 0,  "sev5": 0 }
+    },
+    "totals": { "sev2": 61, "sev3": 1,  "sev4": 1,  "sev5": 1,  "grand": 64 }
+  },
+  {
+    "group": "RNO-73",
+    "statuses": {
+      "Assigned":         { "sev2": 0,  "sev3": 27, "sev4": 4,  "sev5": 0 },
+      "Pending":          { "sev2": 32, "sev3": 1,  "sev4": 1,  "sev5": 0 },
+      "Researching":      { "sev2": 0,  "sev3": 1,  "sev4": 0,  "sev5": 0 },
+      "Work In Progress": { "sev2": 0,  "sev3": 3,  "sev4": 1,  "sev5": 0 }
+    },
+    "totals": { "sev2": 63, "sev3": 1,  "sev4": 6,  "sev5": 0,  "grand": 70 }
+  },
+  {
+    "group": "RNO-76",
+    "statuses": {
+      "Assigned":         { "sev2": 2,  "sev3": 23, "sev4": 4,  "sev5": 0 },
+      "Pending":          { "sev2": 0,  "sev3": 32, "sev4": 2,  "sev5": 0 }
+    },
+    "totals": { "sev2": 2,  "sev3": 55, "sev4": 6,  "sev5": 0,  "grand": 63 }
+  },
+  {
+    "group": "RNO-79",
+    "statuses": {
+      "Assigned":         { "sev2": 0,  "sev3": 7,  "sev4": 13, "sev5": 0 },
+      "Pending":          { "sev2": 0,  "sev3": 26, "sev4": 1,  "sev5": 0 },
+      "Work In Progress": { "sev2": 0,  "sev3": 2,  "sev4": 0,  "sev5": 0 }
+    },
+    "totals": { "sev2": 0,  "sev3": 35, "sev4": 14, "sev5": 0,  "grand": 49 }
+  },
+  {
+    "group": "RNO-82",
+    "statuses": {
+      "Assigned":         { "sev2": 0,  "sev3": 8,  "sev4": 1,  "sev5": 0 },
+      "Pending":          { "sev2": 0,  "sev3": 18, "sev4": 0,  "sev5": 0 },
+      "Work In Progress": { "sev2": 0,  "sev3": 4,  "sev4": 0,  "sev5": 0 }
+    },
+    "totals": { "sev2": 0,  "sev3": 30, "sev4": 1,  "sev5": 0,  "grand": 31 }
+  },
+  {
+    "group": "RNO-85",
+    "statuses": {
+      "Assigned":         { "sev2": 0,  "sev3": 10, "sev4": 1,  "sev5": 0 },
+      "Pending":          { "sev2": 0,  "sev3": 10, "sev4": 0,  "sev5": 0 }
+    },
+    "totals": { "sev2": 0,  "sev3": 20, "sev4": 1,  "sev5": 0,  "grand": 21 }
+  }
+]
