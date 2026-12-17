@@ -1,0 +1,196 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   TV DASHBOARD — fixed viewport, zero scroll
+   Target: 1920×1080 (1080p), 3840×2160 (4K), 1280×720 (HD)
+   All sizes use vw/vh/clamp so the layout scales to any TV resolution.
+═══════════════════════════════════════════════════════════════════════════ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;           /* NO scroll — ever */
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+/* ── App shell: fills exact viewport, nothing overflows ─────────────────── */
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: #0f172a;
+}
+
+/* ── Content area below navbar: fills remaining height ──────────────────── */
+.page-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;              /* critical: lets children shrink below content size */
+  padding: 0.5vh 1vw;
+  gap: 0.5vh;
+  overflow: hidden;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   NAVBAR  — compact, never wraps on TV
+══════════════════════════════════════════════════════════════════════════ */
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.4vh 1.5vw;
+  gap: 1vw;
+  flex-wrap: nowrap;          /* single row on TV */
+  overflow: hidden;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 0.8vw;
+  flex-shrink: 0;
+}
+
+.navbar-title {
+  font-size: clamp(0.7rem, 1.1vw, 1.4rem);
+  font-weight: 800;
+  color: #f1f5f9;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-shadow: 0 1px 6px rgba(56,189,248,0.4);
+  white-space: nowrap;
+}
+
+.navbar-subtitle {
+  font-size: clamp(0.55rem, 0.7vw, 0.85rem);
+  color: #7dd3fc;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+.navbar-center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.navbar-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.1vh;
+  flex-shrink: 0;
+}
+
+.navbar-date {
+  font-size: clamp(0.55rem, 0.75vw, 0.9rem);
+  color: #94a3b8;
+  white-space: nowrap;
+}
+
+.navbar-clock {
+  font-size: clamp(0.75rem, 1.1vw, 1.3rem);
+  font-weight: 700;
+  color: #38bdf8;
+  font-family: monospace;
+  letter-spacing: 0.08em;
+  text-shadow: 0 0 10px rgba(56,189,248,0.5);
+  white-space: nowrap;
+}
+
+.navbar-logo-img {
+  height: clamp(20px, 2.8vh, 36px);
+  width: auto;
+  object-fit: contain;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   PANEL WRAPPERS — flex children that share the viewport height
+══════════════════════════════════════════════════════════════════════════ */
+.panel-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: #1e293b;
+  border-radius: 0.5vw;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   CARD GRIDS — auto-fill, no scroll
+══════════════════════════════════════════════════════════════════════════ */
+.card-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(clamp(120px, 11vw, 190px), 1fr));
+  gap: clamp(4px, 0.5vw, 10px);
+  padding: clamp(4px, 0.6vw, 10px);
+  overflow: hidden;
+  align-content: start;
+  align-items: stretch;   /* all cards in same row → equal height */
+}
+
+.card-grid--dark {
+  background: #0f172a;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   DETAIL TABLES
+══════════════════════════════════════════════════════════════════════════ */
+.detail-scroll {
+  overflow: hidden;           /* TV: no scroll, table must fit */
+}
+
+.detail-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: clamp(0.5rem, 0.65vw, 0.72rem);
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   FOOTER BAR
+══════════════════════════════════════════════════════════════════════════ */
+.footer-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: clamp(4px, 0.8vw, 12px);
+  padding: clamp(4px, 0.5vh, 8px) clamp(8px, 1vw, 16px);
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  overflow: hidden;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   SCROLLBAR — hidden everywhere on TV
+══════════════════════════════════════════════════════════════════════════ */
+::-webkit-scrollbar { display: none; }
+* { scrollbar-width: none; }
+
+/* ══════════════════════════════════════════════════════════════════════════
+   KEYFRAMES
+══════════════════════════════════════════════════════════════════════════ */
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.55; }
+}
+
+@keyframes glow {
+  0%, 100% { box-shadow: 0 0 6px currentColor; }
+  50%       { box-shadow: 0 0 14px currentColor; }
+}
